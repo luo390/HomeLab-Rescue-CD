@@ -1,0 +1,46 @@
+{
+  "image": "HomeLab-Rescue-CD-v1.4-D5-Stars-UG.iso",
+  "sha256": "da91ee9f0915546c2665a7f5b615be62f7f2433d5e31440edb18c57dcb73096c",
+  "sectorBytes": 2048,
+  "sectors": 359000,
+  "bytes": 735232000,
+  "profile": {
+    "medium": "CD-R 80 UG (10129105)",
+    "reference": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio/issues/189",
+    "referenceLabel": "CD-R 80 UG (101129105)",
+    "innerRadiusMm": 24.911660272607765,
+    "outerRadiusMm": 57.93160041561784,
+    "sectors": 359849
+  },
+  "artwork": {
+    "svgSha256": "339a01bbc0396ee7d2f1d249661c21cb7a0c4c1a8ae9ce9fbaa801f337b90257",
+    "sha256": "12486e44295f9e1299c27ef5fbc6a3264c494cefd1ab6f7cce23cac57e427540",
+    "startLba": 281376,
+    "endLbaExclusive": 358984,
+    "sectors": 77608,
+    "estimatedRadiiMm": [
+      52.5313122979705,
+      57.874820252667156
+    ]
+  },
+  "physicalReadback": {
+    "sectorCount": 359000,
+    "bytes": 735232000,
+    "deviceModel": "HP DU8A6SH",
+    "requestedSpeed": "10x",
+    "sha256": "da91ee9f0915546c2665a7f5b615be62f7f2433d5e31440edb18c57dcb73096c",
+    "artworkSha256": "12486e44295f9e1299c27ef5fbc6a3264c494cefd1ab6f7cce23cac57e427540",
+    "identical": true,
+    "fileHashesMatched": 79,
+    "readerRetries": 0,
+    "elapsedSeconds": 274.45,
+    "volume": "HOMELAB_CD",
+    "fileNamesAndLengthsMatched": 79,
+    "vmFiles": [
+      "/VM/IMG/openwrt-25.12.7-x86-64-generic-ext4-combined-efi.img.gz",
+      "/VM/ISO/alpine-virt-3.25.1-x86_64.iso",
+      "/VM/ISO/debian-13-mini.iso",
+      "/VM/ISO/netboot.xyz.iso"
+    ]
+  }
+}
